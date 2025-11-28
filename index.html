@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Galería de Motos — Versión Final</title>
+<link rel="stylesheet" href="style.css">
+
+<body>
+<div class="container">
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden>🏍️</div>
+    <div>
+      <h1>MotosRice — <small style="color:var(--accent)">Tops 2025</small></h1>
+      <div style="font-size:.82rem;color:var(--muted)">Comparativas · Fichas técnicas · Concesionarios</div>
+    </div>
+  </div>
+
+  <nav aria-label="Navegación principal">
+    <a href="#catalogo" >Catálogo</a>
+    <a href="#comparativa" >Comparativa</a>
+    <a href="#contacto" >Contacto</a>
+    <a href="#concesionarios" >Concesionarios</a>
+  </nav>
+
+  <div class="top-controls">
+    <form class="search" role="search" onsubmit="return false;">
+      <label for="q" class="sr-only">Buscar motos</label>
+      <input id="q" type="search" placeholder="Buscar modelo, marca..." aria-label="Buscar motos">
+      <button class="btn" id="searchBtn">🔎</button>
+    </form>
+  </div>
+</header>
+
+<main>
+  <section id="catalogo" class="catalog">
+
+    <!-- Honda -->
+    <section id="honda" class="card" aria-labelledby="honda-title">
+      <h2 id="honda-title"><mark>Honda CBR1000RR Fireblade</mark></h2>
+      <img src="imagenes/CBR.jpg" srcset="imagenes/CBR.jpg 1x, imagenes/CBR@2x.jpg 2x" alt="Honda CBR1000RR — vista lateral" class="thumb" width="800" height="450" loading="lazy">
+      <p>214 HP, control de tracción y modos de conducción para máxima precisión.</p>
+      <button class="btn primary" id="open-honda">Más información</button>
+      <dialog id="dialog-honda" aria-labelledby="honda-title"><h3>Ficha técnica — Honda CBR1000RR</h3>
+        <dl><dt>Motor</dt><dd>999 cc, 4 cilindros</dd><dt>Potencia</dt><dd>214 HP</dd><dt>Uso</dt><dd>Pista</dd></dl>
+        <p>Motocicleta deportiva de alta gama enfocada en el circuito, aunque se puede usar en calle,<br>
+          y se distingue por su aerodinámica avanzada con alerones para generar carga aerodinámica,<br> suspensiones electrónicas (en la versión SP), y una electrónica de última generación como la unidad de medición inercial de 6 ejes. </p>
+          <div class="carrusel">
+            <div class="carrusel" data-folder="honda">
+             <img src="img2/Carrusel/Honda/hondaCBR-1.jpg" alt="Imagen Honda 1">
+             <img src="img2/Carrusel/Honda/hondacbr-2.jpg" alt="Imagen Honda 2">
+              <img src="img2/Carrusel/Honda/hondacbr-3.jpg" alt="Imagen Honda 3">
+          </div>
+         </div>
+        <div style="display:flex;gap:.5rem;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-honda">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Yamaha -->
+    <section id="yamaha" class="card" aria-labelledby="yamaha-title">
+      <h2 id="yamaha-title"><mark>Yamaha YZF-R1</mark></h2>
+      <img src="imagenes/R1.jpg" srcset="imagenes/R1.jpg 1x, imagenes/R1@2x.jpg 2x" alt="Yamaha YZF-R1" class="thumb" width="800" height="450" loading="lazy">
+      <p>Inspirada en MotoGP, con IMU de 6 ejes y control dinámico total.</p>
+      <button class="btn primary" id="open-yamaha">Más información</button>
+      <dialog id="dialog-yamaha"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>998 cc, crossplane</dd><dt>Potencia</dt><dd>200 HP</dd></dl>
+       <p>La Yamaha YZF-R1 es una motocicleta deportiva superdeportiva de 998 cc lanzada por,<br> primera vez en 1998. Se caracteriza por su motor de cuatro cilindros en línea con tecnología crossplane,<br>
+         que ofrece una potencia máxima de \(147.1\text{\ kW}\) a \(13,500\text{\ rpm}\).<br> La moto ha recibido actualizaciones significativas a lo largo de los años, incorporando mejoras en la electrónica, chasis, suspensiones y frenos.</p>
+       <div class="carrusel">
+            <div class="carrusel" data-folder="Yamaha">
+             <img src="img2/Carrusel/Yamaha/YZF-1.jpg" alt="Imagen Yamaha 1">
+             <img src="img2/Carrusel/Yamaha/YZF-2.jpg" alt="Imagen Yamaha 2">
+              <img src="img2/Carrusel/Yamaha/YZF-3.jpg" alt="Imagen Yamaha 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-yamaha">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Kawasaki ZX-10R -->
+    <section id="kawasaki" class="card" aria-labelledby="kawasaki-title">
+      <h2 id="kawasaki-title"><mark>Kawasaki ZX-10R</mark></h2>
+      <img src="imagenes/ZX.jpg" srcset="imagenes/ZX.jpg 1x, imagenes/ZX@2x.jpg 2x" alt="Kawasaki ZX-10R" class="thumb" width="800" height="450" loading="lazy">
+      <p>Motor de 210 HP con aerodinámica avanzada y electrónica de competición.</p>
+      <button class="btn primary" id="open-kawa">Más información</button>
+      <dialog id="dialog-kawa"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>998 cc</dd><dt>Potencia</dt><dd>210 HP</dd><dt>Uso</dt><dd>Circuito</dd></dl>
+        <p>Motocicleta deportiva de alto rendimiento CON 4 cilindros en línea, refrigeración líquida y una potencia de aproximadamente 196-203 CV.<br> Incorpora una tecnología avanzada desarrollada a partir del Mundial de Superbikes,
+           como un chasis de doble viga, suspensión Showa,<br> frenos Brembo y un paquete electrónico que incluye control de tracción y modos de conducción. </p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="Kawasaki">
+             <img src="img2/Carrusel/Kawasaki/ninja-1.jpg" alt="Imagen kawasaki 1">
+             <img src="img2/Carrusel/Kawasaki/ninja-2.jpg" alt="Imagen kawasaki 2">
+              <img src="img2/Carrusel/Kawasaki/ninja-3.jpg" alt="Imagen kawasaki 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-kawa">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Suzuki GSX-R750 -->
+    <section id="suzuki" class="card" aria-labelledby="suzuki-title">
+      <h2 id="suzuki-title"><mark>Suzuki GSX-R750</mark></h2>
+      <img src="imagenes/GSX750.jpg" srcset="imagenes/GSX750.jpg 1x, imagenes/GSX750@2x.jpg 2x" alt="Suzuki GSX-R750" class="thumb" width="800" height="450" loading="lazy">
+      <p>Deportiva ágil con 150 HP, ideal para pista o calle.</p>
+      <button class="btn primary" id="open-suzuki">Más información</button>
+      <dialog id="dialog-suzuki"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>750 cc</dd><dt>Potencia</dt><dd>150 HP</dd></dl>
+        <p>Motocicleta que destaca por su equilibrio entre potencia y agilidad.<br>
+           Su motor de 4 cilindros en línea, refrigerado por líquido y 16 válvulas, produce alrededor de 150 CV y 81 Nm de torque, acoplado a una transmisión de 6 velocidades.<br>
+           Cuenta con una parte ciclo de alta calidad, que incluye horquillas invertidas y monoamortiguador trasero totalmente ajustables, frenos Nissin con pinzas radiales y ABS de serie. </p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="Suzuki">
+             <img src="img2/Carrusel/Suzuki/Suzuki-1.png" alt="Imagen Suzuki 1">
+             <img src="img2/Carrusel/Suzuki/Suzuki-2.jpg" alt="Imagen Suzuki 2">
+              <img src="img2/Carrusel/Suzuki/Suzuki-3.jpg" alt="Imagen Suzuki 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-suzuki">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- BMW S1000R -->
+    <section id="bmw" class="card" aria-labelledby="bmw-title">
+      <h2 id="bmw-title"><mark>BMW S1000R</mark></h2>
+      <img src="imagenes/S1000R.jpg" srcset="imagenes/S1000R.jpg 1x, imagenes/S1000R@2x.jpg 2x" alt="BMW S1000R" class="thumb" width="800" height="450" loading="lazy">
+      <p>165 HP y control dinámico total con estilo naked.</p>
+      <button class="btn primary" id="open-bmw">Más información</button>
+      <dialog id="dialog-bmw"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>999 cc</dd><dt>Potencia</dt><dd>165 HP</dd></dl>
+        <p>Sus características clave incluyen un chasis de doble viga de aluminio, suspensiones ajustables y electrónica avanzada para seguridad en pista y carretera.<br>
+           Las versiones más recientes incorporan aletas aerodinámicas en el frontal y un sistema de control de deslizamiento. </p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="BMW">
+             <img src="img2/Carrusel/BMW/bmw-1.jpg" alt="Imagen BMW 1">
+             <img src="img2/Carrusel/BMW/bmw-2.jpg" alt="Imagen BMW 2">
+              <img src="img2/Carrusel/BMW/bmw-3.jpg" alt="Imagen BMW 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-bmw">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Ducati Panigale V4 -->
+    <section id="ducati" class="card" aria-labelledby="ducati-title">
+      <h2 id="ducati-title"><mark>Ducati Panigale V4</mark></h2>
+      <img src="imagenes/PanigaleV4.jpg" srcset="imagenes/PanigaleV4.jpg 1x, imagenes/PanigaleV4@2x.jpg 2x" alt="Ducati Panigale V4" class="thumb" width="800" height="450" loading="lazy">
+      <p>Superbike italiana de 215 HP con aerodinámica optimizada.</p>
+      <button class="btn primary" id="open-ducati">Más información</button>
+      <dialog id="dialog-ducati"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>1103 cc V4</dd><dt>Potencia</dt><dd>215 HP</dd></dl>
+        <p>Moto de carreras con matrícula, ideal para el circuito pero que, gracias a su electrónica avanzada, resulta controlable para una gama más amplia de pilotos.<br>
+           Los probadores alaban su estabilidad, precisión y la potencia inigualable de su motor V4.</p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="Ducati">
+             <img src="img2/Carrusel/Ducati/ducati-1.jpg" alt="Imagen Ducati 1">
+             <img src="img2/Carrusel/Ducati/ducati-2.jpg" alt="Imagen Ducati 2">
+              <img src="img2/Carrusel/Ducati/ducati-3.jpeg" alt="Imagen Ducati 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-ducati">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Aprilia RSV4 -->
+    <section id="aprilia" class="card" aria-labelledby="aprilia-title">
+      <h2 id="aprilia-title"><mark>Aprilia RSV4 Factory</mark></h2>
+      <img src="imagenes/RSV4.jpg" srcset="imagenes/RSV4.jpg 1x, imagenes/RSV4@2x.jpg 2x" alt="Aprilia RSV4" class="thumb" width="800" height="450" loading="lazy">
+      <p>217 HP, motor V4 y chasis ajustable derivado de MotoGP.</p>
+      <button class="btn primary" id="open-aprilia">Más información</button>
+      <dialog id="dialog-aprilia"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>1099 cc</dd><dt>Potencia</dt><dd>217 HP</dd></dl>
+        <p>Superbike de alto rendimiento aclamada por su inigualable manejabilidad y su potente motor V4, que ofrece una experiencia de conducción muy cercana a las motos de carreras de Aprilia en MotoGP y WSBK.<br>
+        Se maneja con facilidad a pesar de su inmensa potenci, la eficacia del paquete electrónico es uno de sus puntos más alabados </p>
+      <div class="carrusel">
+            <div class="carrusel" data-folder="Aprilia">
+             <img src="img2/Carrusel/Aprilia/aprilia-1.jpg" alt="Imagen Aprilia 1">
+             <img src="img2/Carrusel/Aprilia/aprilia-2.jpg" alt="Imagen Aprilia 2">
+              <img src="img2/Carrusel/Aprilia/aprilia-3.jpg" alt="Imagen Aprilia 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-aprilia">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Ducati Streetfighter V4 -->
+    <section id="streetfighter" class="card" aria-labelledby="streetfighter-title">
+      <h2 id="streetfighter-title"><mark>Ducati Streetfighter V4</mark></h2>
+      <img src="imagenes/StreetfighterV4.jpg" srcset="imagenes/StreetfighterV4.jpg 1x, imagenes/StreetfighterV4@2x.jpg 2x" alt="Ducati Streetfighter V4" class="thumb" width="800" height="450" loading="lazy">
+      <p>208 HP y alas aerodinámicas, la naked más radical.</p>
+      <button class="btn primary" id="open-streetfighter">Más información</button>
+      <dialog id="dialog-streetfighter"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>1103 cc</dd><dt>Potencia</dt><dd>208 HP</dd></dl>
+        <p>Es una naked de alto rendimiento que combina la potencia de una superbike con la agilidad de una moto naked.<br>
+         Su diseño agresivo y su ergonomía permiten una conducción emocionante tanto en carretera como en circuito.</p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="Ducati V4">
+             <img src="img2/Carrusel/Ducati V4/ducativ4-1.jpg" alt="Imagen Ducati 1">
+             <img src="img2/Carrusel/Ducati V4/ducativ4-2.png" alt="Imagen Ducati 2">
+              <img src="img2/Carrusel/Ducati V4/ducativ4-3.jpg" alt="Imagen Ducati 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-streetfighter">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Kawasaki Z900 -->
+    <section id="z900" class="card" aria-labelledby="z900-title">
+      <h2 id="z900-title"><mark>Kawasaki Z900</mark></h2>
+      <img src="imagenes/Z900.jpg" srcset="imagenes/Z900.jpg 1x, imagenes/Z900@2x.jpg 2x" alt="Kawasaki Z900" class="thumb" width="800" height="450" loading="lazy">
+      <p>125 HP, naked equilibrada y cómoda para el día a día.</p>
+      <button class="btn primary" id="open-z900">Más información</button>
+      <dialog id="dialog-z900"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>948 cc</dd><dt>Potencia</dt><dd>125 HP</dd></dl>
+        <p>Es conocida por su equilibrio entre potencia y comodidad. Su diseño muscular y su chasis ligero ofrecen una experiencia de conducción dinámica,<br>
+         ideal tanto para principiantes como para motociclistas experimentados.</p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="kawasaki">
+             <img src="img2/Carrusel/Kawasaki Z900/z900-1.png" alt="Imagen kawasaki 1">
+             <img src="img2/Carrusel/Kawasaki Z900/z900-2.png" alt="Imagen kawasaki 2">
+              <img src="img2/Carrusel/Kawasaki Z900/z900-3.png" alt="Imagen kawasaki 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-z900">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Kawasaki Z1000 -->
+    <section id="z1000" class="card" aria-labelledby="z1000-title">
+      <h2 id="z1000-title"><mark>Kawasaki Z1000</mark></h2>
+      <img src="imagenes/Z1000.jpg" srcset="imagenes/Z1000.jpg 1x, imagenes/Z1000@2x.jpg 2x" alt="Kawasaki Z1000" class="thumb" width="800" height="450" loading="lazy">
+      <p>140 HP y diseño agresivo, sin excesos electrónicos.</p>
+      <button class="btn primary" id="open-z1000">Más información</button>
+      <dialog id="dialog-z1000"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>1043 cc</dd><dt>Potencia</dt><dd>140 HP</dd></dl>
+        <p>Naked que destaca por su diseño agresivo y su potente motor. Ofrece una experiencia de conducción emocionante<br>
+         y es ideal para quienes buscan una moto versátil, adecuada para el uso diario y el fin de semana.</p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="Kawasaki">
+             <img src="img2/Carrusel/Kawasaki Z1000/Z1000-1.jpg" alt="Imagen kawasaki 1">
+             <img src="img2/Carrusel/Kawasaki Z1000/Z1000-2.jpg" alt="Imagen kawasaki 2">
+              <img src="img2/Carrusel/Kawasaki Z1000/Z1000-3.jpg" alt="Imagen kawasaki 3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-z1000">Cerrar</button></div>
+      </dialog>
+    </section>
+
+    <!-- Yamaha MT-10 -->
+    <section id="mt10" class="card" aria-labelledby="mt10-title">
+      <h2 id="mt10-title"><mark>Yamaha MT-10</mark></h2>
+      <img src="imagenes/MT10.jpg" srcset="imagenes/MT10.jpg 1x, imagenes/MT10@2x.jpg 2x" alt="Yamaha MT-10" class="thumb" width="800" height="450" loading="lazy">
+      <p>165 HP, motor crossplane derivado de la R1.</p>
+      <button class="btn primary" id="open-mt10">Más información</button>
+      <dialog id="dialog-mt10"><h3>Ficha técnica</h3><dl><dt>Motor</dt><dd>998 cc</dd><dt>Potencia</dt><dd>165 HP</dd></dl>
+        <p>Naked que combina un diseño agresivo con un rendimiento excepcional. Su motor derivado de la YZF-R1 proporciona<br>
+         una aceleración impresionante y su ergonomía está diseñada para ofrecer confort en trayectos largos. </p>
+        <div class="carrusel">
+            <div class="carrusel" data-folder="Yamaha ">
+             <img src="img2/Carrusel/Yamaha MT-10/MT10-1.jpg" alt="Imagen Yamaha  1">
+             <img src="img2/Carrusel/Yamaha MT-10/MT10-2.jpg" alt="Imagen Yamaha  2">
+              <img src="img2/Carrusel/Yamaha MT-10/MT10-3.jpg" alt="Imagen Yamaha  3">
+          </div>
+         </div>
+        <div style="display:flex;justify-content:flex-end;padding:0 1rem 1rem;"><button class="btn" id="close-mt10">Cerrar</button></div>
+      </dialog>
+    </section>
+
+  </section>
+
+  <aside id="comparativa" class="card stats" aria-labelledby="comp-title">
+    <h2 id="comp-title">Comparativa técnica</h2>
+
+    <form id="filtros" aria-label="Filtros de búsqueda">
+      <label>Marca:
+        <select id="marca">
+          <option value="todas">Todas</option>
+          <option>Honda</option><option>Yamaha</option><option>Kawasaki</option>
+          <option>Suzuki</option><option>BMW</option><option>Ducati</option><option>Aprilia</option>
+        </select>
+      </label>
+
+      <label>Cilindrada:
+        <select id="cilindrada">
+          <option value="todas">Todas</option>
+          <option value="menor800">Menor de 800cc</option>
+          <option value="800a1000">800–1000cc</option>
+          <option value="mayor1000">Mayor de 1000cc</option>
+        </select>
+      </label>
+    </form>
+
+    <table id="tabla-motos" aria-live="polite">
+      <thead><tr><th>Modelo</th><th>Motor (cc)</th><th>HP</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <canvas id="graficoPotencia" width="340" height="240" aria-label="Gráfico de potencia"></canvas>
+  </aside>
+</main>
+
+<section id="concesionarios" class="card">
+  <h2><mark>Mapa de concesionarios</mark></h2>
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.572320168614!2d-101.68930828506715!3d21.14237768593257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842bbf02b6ee33b9%3A0x2b4fdf882e0cdb7b!2sBlvd.%20Campestre%2099%2C%20Pe%C3%B1itas%2C%2037180%20Le%C3%B3n%20de%20los%20Aldama%2C%20Gto.%2C%20M%C3%A9xico!5e0!3m2!1ses!2smx!4v1731000000000!5m2!1ses!2smx"
+    width="100%" height="320" style="border:0;border-radius:10px;" allowfullscreen loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade" title="Mapa de concesionarios - León, Gto."></iframe>
+
+  <p style="text-align:center;margin-top:.6rem;">
+    <a href="https://maps.app.goo.gl/cMimFWFjr5kYFkZ28" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:none;font-weight:700">📍 Ver en Google Maps</a>
+  </p>
+
+  <div id="contacto" class="card">
+    <div class="tender-list">
+      <tender-card name="Centro de Servicio 3722" phone="4771995199" address="Blvrd Miguel Hidalgo 909-A, León, Gto."></tender-card>
+      <tender-card name="Euromoto SA de CV" phone="4778534291" address="Blvd. Campestre 99, Peñitas, 37180 León de los Aldama, Gto., México"></tender-card>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 — Galería de Motos · Creado por Gutierrez Valadez Mauricio Alexander , Guerrero Cervera Josue Alejandro , Cleto López Osiris Sarai</p>
+</footer>
+<script src="java.js"></script>  
+</div>
+</body>
+</html>
